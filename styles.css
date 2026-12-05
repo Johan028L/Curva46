@@ -1,0 +1,308 @@
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #151515;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+p {
+    color: #cccccc;
+    line-height: 1.5;
+}
+
+/* Encabezado y menú */
+header {
+    background-color: #090909;
+    padding: 10px 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #333333;
+}
+
+.logo {
+    width: 160px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 18px 0;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #dddddd;
+}
+
+nav a:hover, nav a.activo {
+    color: #f8e000;
+    border-bottom: 3px solid #f8e000;
+}
+
+.redes a {
+    font-size: 13px;
+    margin-left: 10px;
+}
+
+.redes a:hover {
+    color: #f8e000;
+}
+
+/* Portada */
+.portada {
+    display: flex;
+    align-items: center;
+    background-color: #090909;
+    border-bottom: 3px solid #f8e000;
+}
+
+.portada-texto {
+    width: 40%;
+    padding: 40px 4%;
+}
+
+.foto-portada {
+    width: 60%;
+    height: 430px;
+    object-fit: cover;
+}
+
+.etiqueta {
+    display: inline-block;
+    background-color: #f8e000;
+    color: black;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 54px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+h1 em {
+    color: #f8e000;
+}
+
+.portada p {
+    font-size: 17px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 14px 18px;
+    background-color: #f8e000;
+    color: black;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.boton:hover {
+    background-color: white;
+}
+
+.portada small {
+    display: block;
+    color: #aaaaaa;
+    font-size: 11px;
+}
+
+/* Contenido y títulos */
+.contenedor {
+    width: 94%;
+    max-width: 1450px;
+    margin: auto;
+}
+
+.seccion {
+    padding: 35px 0 15px;
+}
+
+.titulo-seccion {
+    border-bottom: 3px solid #f8e000;
+    padding-bottom: 9px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: 26px;
+    font-style: italic;
+    margin: 0;
+}
+
+h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.subtitulo {
+    margin-bottom: 20px;
+}
+
+/* Noticias */
+.inicio-contenido {
+    display: flex;
+    gap: 25px;
+    padding-top: 30px;
+}
+
+.inicio-contenido section {
+    width: 72%;
+}
+
+.inicio-contenido aside {
+    width: 28%;
+}
+
+.noticias {
+    display: flex;
+    gap: 18px;
+}
+
+.noticia {
+    width: 50%;
+    background-color: #101010;
+    border: 1px solid #333333;
+}
+
+.noticia img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.contenido {
+    padding: 15px;
+}
+
+.noticia p {
+    font-size: 14px;
+}
+
+.noticia time {
+    display: block;
+    font-size: 12px;
+    color: #aaaaaa;
+    margin: 15px 0 10px;
+}
+
+.nota {
+    font-size: 12px;
+    color: #aaaaaa;
+}
+
+/* Resumen de calendario y resultados */
+.panel {
+    background-color: #101010;
+    border: 1px solid #333333;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.panel h3 {
+    border-left: 4px solid #f8e000;
+    padding-left: 10px;
+}
+
+.panel p {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #333333;
+    padding: 10px 0;
+    margin: 0;
+    font-size: 13px;
+}
+
+.panel b {
+    color: #f8e000;
+}
+
+.panel small {
+    color: #aaaaaa;
+}
+
+/* Tarjetas de pilotos y equipos */
+.pilotos, .equipos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.piloto, .equipos article {
+    width: 32%;
+    padding: 20px;
+    margin-bottom: 15px;
+    background-color: #101010;
+    border: 1px solid #333333;
+    border-top: 3px solid #f8e000;
+}
+
+.piloto strong {
+    font-size: 50px;
+    font-style: italic;
+    color: #f8e000;
+}
+
+.piloto p, .equipos p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.piloto span, .equipos span {
+    font-size: 12px;
+    font-weight: bold;
+    color: #f8e000;
+}
+
+/* Tablas de calendario y resultados */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #101010;
+    text-align: left;
+}
+
+th, td {
+    padding: 13px 18px;
+    border-bottom: 1px solid #333333;
+    font-size: 14px;
+}
+
+th {
+    background-color: #f8e000;
+    color: black;
+}
+
+tr:nth-child(even) {
+    background-color: #222222;
+}
+
+.amarillo {
+    color: #f8e000;
+    font-weight: bold;
+}
+
+.podio-titulo {
+    margin-top: 30px;
+}
+
+#resultados {
+    padding-bottom: 35px;
+}
+
+#resultados .equipos article {
+    width: 49%;
+}
